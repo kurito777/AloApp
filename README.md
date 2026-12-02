@@ -11,6 +11,28 @@ app movil para tecnicos en terreno, contralando la operación y trazabilidad.
 | Kevin Peredo | Análisis, Desarrollo, documentación de requisitos y pruebas funcionales |
 | Ian Ampuero | Análisis, Desarrollo, arquitectura, documentación de requisitos y pruebas funcionales |
 
+## Autoría y identidades en Git
+
+El historial del repositorio tiene commits con distintos nombres y correos, pero todos corresponden a los dos integrantes del equipo:
+
+| Integrante | Identidades en Git |
+|---|---|
+| Kevin Peredo | `Kevin Peredo` (ke.peredo@duocuc.cl) y `zeinek` (su cuenta de GitHub) |
+| Ian Ampuero | `Ian Ampuero` (cuenta `kurito777`, dueño del repositorio) e `ianampuero-alt` |
+
+Los commits con el correo `tuemail@ejemplo.com` son de Ian: era un correo de ejemplo que quedó sin configurar en su Git. Ya se configuró con datos reales y el archivo `.mailmap` de la raíz unifica las identidades para que `git shortlog` y `git log` muestren a cada integrante con un solo nombre.
+
+## Uso de inteligencia artificial
+
+El equipo usó herramientas de IA como apoyo en el desarrollo, y por eso el repositorio incluye su configuración:
+
+| Archivo o carpeta | Qué es |
+|---|---|
+| `CLAUDE.md`, `alo_field_app/.claude/` | Configuración de Claude Code (incluye la herramienta graphify, que genera un mapa del código para consultarlo). |
+| `.mcp.json` | Servidores MCP usados con Claude Code: Figma (diseño de la interfaz) y Repomix (empaquetar el código como contexto). |
+
+La IA se usó como apoyo en programación, documentación y diseño de la interfaz. Los requisitos, las decisiones de alcance y arquitectura, las pruebas y la revisión de todo lo generado son del equipo.
+
 ## 1. Tecnologías utilizadas
 
 | Categoría | Tecnología | Descripción |
